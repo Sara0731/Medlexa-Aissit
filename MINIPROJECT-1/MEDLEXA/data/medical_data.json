@@ -1,0 +1,482 @@
+[
+  {
+    "id": "D1",
+    "topic": "Diabetes",
+    "section": "definition",
+    "content": "Diabetes is a chronic, progressive disease characterized by elevated blood glucose levels.",
+    "source": "WHO Global Report on Diabetes",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "D2",
+    "topic": "Diabetes",
+    "section": "definition",
+    "content": "Diabetes occurs when the pancreas does not produce enough insulin or when the body cannot effectively use the insulin it produces.",
+    "source": "WHO Global Report on Diabetes",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "D3",
+    "topic": "Diabetes",
+    "section": "symptoms",
+    "content": "Symptoms include excessive urination, thirst, constant hunger, weight loss, vision changes, and fatigue.",
+    "source": "WHO Global Report on Diabetes",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "D4",
+    "topic": "Diabetes",
+    "section": "causes",
+    "content": "Type 1 diabetes is caused by insufficient insulin production, while Type 2 diabetes results from ineffective use of insulin.",
+    "source": "WHO Global Report on Diabetes",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "D5",
+    "topic": "Diabetes",
+    "section": "risk_factors",
+    "content": "Risk factors include overweight, obesity, physical inactivity, unhealthy diet, smoking, older age, and family history.",
+    "source": "WHO Global Report on Diabetes",
+    "metadata": { "type": "type2", "confidence": "high" }
+  },
+  {
+    "id": "D6",
+    "topic": "Diabetes",
+    "section": "complications",
+    "content": "Uncontrolled diabetes can lead to damage to the heart, blood vessels, eyes, kidneys, and nerves.",
+    "source": "WHO Global Report on Diabetes",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "D7",
+    "topic": "Diabetes",
+    "section": "management",
+    "content": "Management includes blood glucose control through diet, physical activity, medication, and regular screening for complications.",
+    "source": "WHO Global Report on Diabetes",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "D8",
+    "topic": "Diabetes",
+    "section": "management",
+    "content": "Early diagnosis and access to basic diagnostics such as blood glucose testing are essential for better outcomes.",
+    "source": "WHO Global Report on Diabetes",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "D9",
+    "topic": "Diabetes",
+    "section": "statistics",
+    "content": "Globally, approximately 422 million adults were living with diabetes in 2014.",
+    "source": "WHO Global Report on Diabetes",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "D10",
+    "topic": "Diabetes",
+    "section": "statistics",
+    "content": "Diabetes caused around 1.5 million deaths in 2012, with additional deaths due to high blood glucose.",
+    "source": "WHO Global Report on Diabetes",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "D11",
+    "topic": "Diabetes",
+    "section": "diagnosis",
+    "content": "Diabetes can be diagnosed using blood glucose tests such as fasting plasma glucose, oral glucose tolerance test, or HbA1c levels.",
+    "source": "WHO Guidelines",
+    "metadata": { "type": "diagnostic_methods", "confidence": "high" }
+  },
+  {
+    "id": "D12",
+    "topic": "Diabetes",
+    "section": "prevention",
+    "content": "Prevention includes maintaining a healthy weight, eating a balanced diet, engaging in regular physical activity, and avoiding tobacco use.",
+    "source": "WHO Guidelines",
+    "metadata": { "type": "prevention_strategies", "confidence": "high" }
+  },
+  {
+    "id": "D13",
+    "topic": "Diabetes",
+    "section": "lifestyle",
+    "content": "Lifestyle changes such as reducing sugar intake, increasing fiber consumption, and staying physically active help control diabetes.",
+    "source": "WHO Guidelines",
+    "metadata": { "type": "lifestyle_modification", "confidence": "high" }
+  },
+  {
+    "id": "D14",
+    "topic": "Diabetes",
+    "section": "when_to_see_doctor",
+    "content": "Medical advice should be sought if symptoms like excessive thirst, frequent urination, or unexplained weight loss occur.",
+    "source": "WHO Guidelines",
+    "metadata": { "type": "clinical_urgency", "confidence": "high" }
+  },
+  {
+    "id": "D15",
+    "topic": "Diabetes",
+    "section": "definition",
+    "content": "Gestational diabetes is hyperglycaemia with blood glucose values above normal but below those diagnostic of diabetes, occurring during pregnancy.",
+    "source": "WHO Fact Sheets",
+    "metadata": { "type": "gestational", "confidence": "high" }
+  },
+  {
+    "id": "D16",
+    "topic": "Diabetes",
+    "section": "complications",
+    "content": "Diabetes is a leading cause of blindness, kidney failure, heart attacks, stroke and lower limb amputation.",
+    "source": "WHO Fact Sheets",
+    "metadata": { "type": "long_term_effects", "confidence": "high" }
+  },
+  {
+    "id": "D17",
+    "topic": "Diabetes",
+    "section": "statistics",
+    "content": "Between 2000 and 2019, there was a 3% increase in diabetes mortality rates by age.",
+    "source": "WHO Global Health Estimates",
+    "metadata": { "type": "mortality_trends", "confidence": "high" }
+  },
+  {
+    "id": "D18",
+    "topic": "Diabetes",
+    "section": "management",
+    "content": "People with Type 1 diabetes require daily injections of insulin to survive.",
+    "source": "WHO Fact Sheets",
+    "metadata": { "type": "type1_treatment", "confidence": "high" }
+  },
+  {
+    "id": "D19",
+    "topic": "Diabetes",
+    "section": "statistics",
+    "content": "The prevalence of diabetes has been rising more rapidly in low- and middle-income countries than in high-income countries.",
+    "source": "WHO Fact Sheets",
+    "metadata": { "type": "epidemiology", "confidence": "high" }
+  },
+  {
+    "id": "D20",
+    "topic": "Diabetes",
+    "section": "prevention",
+    "content": "Simple lifestyle measures have been shown to be effective in preventing or delaying the onset of type 2 diabetes.",
+    "source": "WHO Fact Sheets",
+    "metadata": { "type": "type2_prevention", "confidence": "high" }
+  },
+  {
+    "id": "H1",
+    "topic": "Hypertension",
+    "section": "definition",
+    "content": "Hypertension is a chronic, persistent, largely asymptomatic disease characterized by the persistent elevation of blood pressure.",
+    "source": "Standard Treatment Guidelines: Hypertension (India)",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "H2",
+    "topic": "Hypertension",
+    "section": "definition",
+    "content": "In persons under 80 years of age, hypertension is diagnosed when there is persistent elevation of systolic blood pressure (SBP) > 140 mm Hg and/or diastolic blood pressure (DBP) > 90 mm Hg.",
+    "source": "Standard Treatment Guidelines: Hypertension (India)",
+    "metadata": { "type": "diagnostic_criteria", "confidence": "high" }
+  },
+  {
+    "id": "H3",
+    "topic": "Hypertension",
+    "section": "symptoms",
+    "content": "Hypertension is most often an asymptomatic condition, meaning many patients are unaware of their status because they do not feel ill.",
+    "source": "Standard Treatment Guidelines: Hypertension (India)",
+    "metadata": { "type": "clinical_presentation", "confidence": "high" }
+  },
+  {
+    "id": "H4",
+    "topic": "Hypertension",
+    "section": "causes",
+    "content": "The burden of hypertension is contributed to by lifestyle factors such as high salt intake, alcohol and tobacco consumption, obesity, and sedentary lifestyles.",
+    "source": "Standard Treatment Guidelines: Hypertension (India)",
+    "metadata": { "type": "risk_factors_and_causes", "confidence": "high" }
+  },
+  {
+    "id": "H5",
+    "topic": "Hypertension",
+    "section": "risk_factors",
+    "content": "High-risk groups include the elderly (>60 years), those with diabetes, obese individuals, current smokers, and persons with a strong family history of heart disease or stroke.",
+    "source": "Standard Treatment Guidelines: Hypertension (India)",
+    "metadata": { "type": "population_risk", "confidence": "high" }
+  },
+  {
+    "id": "H6",
+    "topic": "Hypertension",
+    "section": "complications",
+    "content": "Uncontrolled hypertension can lead to severe complications, including ischemic heart disease, stroke, congestive heart failure, and chronic kidney disease.",
+    "source": "Standard Treatment Guidelines: Hypertension (India)",
+    "metadata": { "type": "complications", "confidence": "high" }
+  },
+  {
+    "id": "H7",
+    "topic": "Hypertension",
+    "section": "management",
+    "content": "Management involves lifestyle modifications (weight reduction, salt restriction, tobacco cessation) and drug therapy using classes such as ACE inhibitors, Calcium channel blockers, and thiazide diuretics.",
+    "source": "Standard Treatment Guidelines: Hypertension (India)",
+    "metadata": { "type": "treatment", "confidence": "high" }
+  },
+  {
+    "id": "H8",
+    "topic": "Hypertension",
+    "section": "management",
+    "content": "The target blood pressure for most individuals under 80 is < 140/90 mm Hg, while for those over 80, the target systolic pressure is < 150 mm Hg.",
+    "source": "Standard Treatment Guidelines: Hypertension (India)",
+    "metadata": { "type": "targets", "confidence": "high" }
+  },
+  {
+    "id": "H9",
+    "topic": "Hypertension",
+    "section": "statistics",
+    "content": "Hypertension is estimated to contribute to 1.6 million deaths annually in India due to ischemic heart disease and stroke.",
+    "source": "Standard Treatment Guidelines: Hypertension (India)",
+    "metadata": { "type": "mortality", "confidence": "high" }
+  },
+  {
+    "id": "H10",
+    "topic": "Hypertension",
+    "section": "statistics",
+    "content": "The overall prevalence of hypertension in India is estimated at 29.8%, with higher rates observed in urban areas (33.8%) compared to rural areas (27.6%).",
+    "source": "Standard Treatment Guidelines: Hypertension (India)",
+    "metadata": { "type": "prevalence", "confidence": "high" }
+  },
+  {
+    "id": "H11",
+    "topic": "Hypertension",
+    "section": "diagnosis",
+    "content": "Hypertension is diagnosed by measuring blood pressure using a sphygmomanometer on multiple occasions.",
+    "source": "WHO Guidelines",
+    "metadata": { "type": "diagnostic_procedure", "confidence": "high" }
+  },
+  {
+    "id": "H12",
+    "topic": "Hypertension",
+    "section": "prevention",
+    "content": "Prevention includes reducing salt intake, maintaining a healthy weight, exercising regularly, and avoiding tobacco and alcohol.",
+    "source": "WHO Guidelines",
+    "metadata": { "type": "prevention_strategies", "confidence": "high" }
+  },
+  {
+    "id": "H13",
+    "topic": "Hypertension",
+    "section": "lifestyle",
+    "content": "Lifestyle changes such as stress management, balanced diet, and regular physical activity help control blood pressure.",
+    "source": "WHO Guidelines",
+    "metadata": { "type": "lifestyle_modification", "confidence": "high" }
+  },
+  {
+    "id": "H14",
+    "topic": "Hypertension",
+    "section": "when_to_see_doctor",
+    "content": "Medical attention is needed if blood pressure readings are consistently high or symptoms like severe headache or chest pain occur.",
+    "source": "WHO Guidelines",
+    "metadata": { "type": "clinical_urgency", "confidence": "high" }
+  },
+  {
+    "id": "H15",
+    "topic": "Hypertension",
+    "section": "statistics",
+    "content": "An estimated 1.28 billion adults aged 30–79 years worldwide have hypertension, most living in low- and middle-income countries.",
+    "source": "WHO Global Report",
+    "metadata": { "type": "global_prevalence", "confidence": "high" }
+  },
+  {
+    "id": "H16",
+    "topic": "Hypertension",
+    "section": "statistics",
+    "content": "Approximately 46% of adults with hypertension are unaware that they have the condition.",
+    "source": "WHO Global Report",
+    "metadata": { "type": "awareness_gap", "confidence": "high" }
+  },
+  {
+    "id": "H17",
+    "topic": "Hypertension",
+    "section": "risk_factors",
+    "content": "Non-modifiable risk factors include a family history of hypertension, age over 65 years and co-existing diseases such as diabetes or kidney disease.",
+    "source": "WHO Fact Sheet",
+    "metadata": { "type": "non_modifiable_risk", "confidence": "high" }
+  },
+  {
+    "id": "H18",
+    "topic": "Hypertension",
+    "section": "complications",
+    "content": "Hypertension is a major cause of premature death worldwide and can cause kidney damage, leading to kidney failure.",
+    "source": "WHO Fact Sheet",
+    "metadata": { "type": "complications", "confidence": "high" }
+  },
+  {
+    "id": "H19",
+    "topic": "Hypertension",
+    "section": "management",
+    "content": "WHO recommends that all adults with hypertension should be offered pharmacological treatment and advice on lifestyle interventions.",
+    "source": "WHO Guidelines on Pharmacological Treatment",
+    "metadata": { "type": "treatment_recommendation", "confidence": "high" }
+  },
+  {
+    "id": "H20",
+    "topic": "Hypertension",
+    "section": "symptoms",
+    "content": "When symptoms do occur, they can include early morning headaches, nosebleeds, irregular heart rhythms, vision changes, and buzzing in the ears.",
+    "source": "WHO Fact Sheet",
+    "metadata": { "type": "symptomatology", "confidence": "high" }
+  },
+  {
+    "id": "F1",
+    "topic": "Fever",
+    "section": "definition",
+    "content": "Fever is defined as an elevation in core body temperature above the daily range of 98.6°F (37°C)[cite: 10, 31].",
+    "source": "Stepwise Guide for Diagnosis and Management of Fever in Primary Care",
+    "metadata": { "type": "general", "confidence": "high" }
+  },
+  {
+    "id": "F2",
+    "topic": "Fever",
+    "section": "definition",
+    "content": "Undifferentiated febrile illnesses are characterized by a fever of >38.3°C (101.0°F) for more than 2 days and lasting up to 14 days without organ-specific symptoms at onset[cite: 12, 20].",
+    "source": "Stepwise Guide for Diagnosis and Management of Fever in Primary Care",
+    "metadata": { "type": "classification", "confidence": "high" }
+  },
+  {
+    "id": "F3",
+    "topic": "Fever",
+    "section": "symptoms",
+    "content": "Common non-specific symptoms accompanying fever include chills, headaches, retro-orbital pain, myalgia, malaise, nausea, vomiting, arthralgia, and rash[cite: 20, 21, 27].",
+    "source": "Stepwise Guide for Diagnosis and Management of Fever in Primary Care",
+    "metadata": { "type": "clinical_presentation", "confidence": "high" }
+  },
+  {
+    "id": "F4",
+    "topic": "Fever",
+    "section": "causes",
+    "content": "The etiologies of fever in India are diverse, including tropical infections like dengue, enteric fever, scrub typhus, bacterial sepsis, malaria, and leptospirosis[cite: 18].",
+    "source": "Stepwise Guide for Diagnosis and Management of Fever in Primary Care",
+    "metadata": { "type": "etiology", "confidence": "high" }
+  },
+  {
+    "id": "F5",
+    "topic": "Fever",
+    "section": "risk_factors",
+    "content": "High-risk populations requiring careful evaluation include the elderly, pregnant women, and individuals with comorbidities such as diabetes, chronic kidney disease, or immunosuppression[cite: 44, 49, 51].",
+    "source": "Stepwise Guide for Diagnosis and Management of Fever in Primary Care",
+    "metadata": { "type": "population_risk", "confidence": "high" }
+  },
+  {
+    "id": "F6",
+    "topic": "Fever",
+    "section": "complications",
+    "content": "Severe complications vary by cause but can include ARDS, acute renal failure, cerebral malaria, shock, myocarditis, and multiple organ dysfunction syndrome (MODS)[cite: 54, 55, 56, 57].",
+    "source": "Stepwise Guide for Diagnosis and Management of Fever in Primary Care",
+    "metadata": { "type": "complications", "confidence": "high" }
+  },
+  {
+    "id": "F7",
+    "topic": "Fever",
+    "section": "management",
+    "content": "Management typically relies on supportive therapy with antipyretics and, where appropriate based on clinical grounds or testing, empirical antibiotics or antimalarial drugs[cite: 29, 98].",
+    "source": "Stepwise Guide for Diagnosis and Management of Fever in Primary Care",
+    "metadata": { "type": "treatment", "confidence": "high" }
+  },
+  {
+    "id": "F8",
+    "topic": "Fever",
+    "section": "management",
+    "content": "A stepwise diagnostic approach involves medical history evaluation, clinical examination, assessment of disease severity, and performing diagnostic tests[cite: 41].",
+    "source": "Stepwise Guide for Diagnosis and Management of Fever in Primary Care",
+    "metadata": { "type": "diagnostic_protocol", "confidence": "high" }
+  },
+  {
+    "id": "F9",
+    "topic": "Fever",
+    "section": "statistics",
+    "content": "India contributes significantly to the global burden of dengue infection[cite: 15].",
+    "source": "Stepwise Guide for Diagnosis and Management of Fever in Primary Care",
+    "metadata": { "type": "epidemiology", "confidence": "high" }
+  },
+  {
+    "id": "F10",
+    "topic": "Fever",
+    "section": "statistics",
+    "content": "Among adult febrile illness cases in India, dengue and enteric fever are among the most common causes[cite: 18].",
+    "source": "Stepwise Guide for Diagnosis and Management of Fever in Primary Care",
+    "metadata": { "type": "prevalence", "confidence": "high" }
+  },
+  {
+    "id": "F11",
+    "topic": "Fever",
+    "section": "definition",
+    "content": "Fever is commonly defined by WHO as a body temperature ≥38°C measured orally or equivalent, indicating a possible infectious or inflammatory process.",
+    "source": "World Health Organization (WHO) Clinical Guidelines",
+    "metadata": { "type": "definition", "confidence": "high" }
+  },
+  {
+    "id": "F12",
+    "topic": "Fever",
+    "section": "triage",
+    "content": "WHO recommends rapid triage of febrile patients to identify emergency signs such as airway compromise, severe dehydration, shock, or altered consciousness.",
+    "source": "WHO Emergency Triage Assessment and Treatment (ETAT)",
+    "metadata": { "type": "triage_protocol", "confidence": "high" }
+  },
+  {
+    "id": "F13",
+    "topic": "Fever",
+    "section": "infection_control",
+    "content": "WHO advises standard infection prevention measures including hand hygiene, respiratory etiquette, and isolation precautions for patients presenting with fever and suspected infection.",
+    "source": "WHO Infection Prevention and Control Guidelines",
+    "metadata": { "type": "public_health", "confidence": "high" }
+  },
+  {
+    "id": "F14",
+    "topic": "Fever",
+    "section": "malaria_screening",
+    "content": "WHO recommends malaria testing for all patients with fever living in or returning from malaria-endemic regions before initiating antimalarial treatment.",
+    "source": "WHO Guidelines for Malaria",
+    "metadata": { "type": "diagnostic_recommendation", "confidence": "high" }
+  },
+  {
+    "id": "F15",
+    "topic": "Fever",
+    "section": "antibiotic_use",
+    "content": "WHO emphasizes rational antibiotic use and recommends avoiding antibiotics in uncomplicated viral fever to prevent antimicrobial resistance.",
+    "source": "WHO Antimicrobial Stewardship Guidelines",
+    "metadata": { "type": "treatment_policy", "confidence": "high" }
+  },
+  {
+    "id": "F16",
+    "topic": "Fever",
+    "section": "child_health",
+    "content": "Under WHO Integrated Management of Childhood Illness (IMCI), children with fever should be assessed for danger signs including inability to drink, convulsions, lethargy, or persistent vomiting.",
+    "source": "WHO Integrated Management of Childhood Illness (IMCI)",
+    "metadata": { "type": "pediatric_guideline", "confidence": "high" }
+  },
+  {
+    "id": "F17",
+    "topic": "Fever",
+    "section": "supportive_care",
+    "content": "WHO recommends supportive care for fever including adequate hydration, nutritional support, monitoring of temperature, and use of antipyretics when clinically indicated.",
+    "source": "WHO Clinical Management Guidance",
+    "metadata": { "type": "supportive_management", "confidence": "high" }
+  },
+  {
+    "id": "F18",
+    "topic": "Fever",
+    "section": "surveillance",
+    "content": "WHO promotes surveillance of febrile illnesses to detect outbreaks early, particularly for dengue, influenza, malaria, and emerging infectious diseases.",
+    "source": "WHO Global Surveillance Strategy",
+    "metadata": { "type": "epidemiology", "confidence": "high" }
+  },
+  {
+    "id": "F19",
+    "topic": "Fever",
+    "section": "travel_health",
+    "content": "WHO advises evaluation of travel history in febrile patients to identify exposure risks such as malaria, viral hemorrhagic fevers, or emerging infections.",
+    "source": "WHO International Travel and Health Guidelines",
+    "metadata": { "type": "risk_assessment", "confidence": "high" }
+  },
+  {
+    "id": "F20",
+    "topic": "Fever",
+    "section": "public_health_action",
+    "content": "WHO recommends prompt reporting of unusual clusters of fever cases to public health authorities to enable outbreak investigation and response.",
+    "source": "WHO International Health Regulations (IHR)",
+    "metadata": { "type": "public_health_response", "confidence": "high" }
+  }
+]
